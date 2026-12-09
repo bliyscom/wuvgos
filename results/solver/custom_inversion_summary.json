@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-09-06T22:17:18.626818",
+  "total_sessions_inverted": 24,
+  "valid_baselines_evaluated": 72,
+  "mean_postfit_wrms_ps": {
+    "traditional": 20971.036938761314,
+    "ai_prior": 20971.036938761255,
+    "hybrid": 21348.58775107432
+  },
+  "mean_baseline_repeatability_mm": {
+    "traditional": 96.03777777777776,
+    "ai_prior": 96.03777777777776,
+    "hybrid": 45.7948611111111
+  },
+  "median_baseline_repeatability_mm": {
+    "traditional": 67.635,
+    "ai_prior": 67.635,
+    "hybrid": 35.42
+  },
+  "overall_blr_improvement_pct": {
+    "ai_prior_vs_traditional": 0.0,
+    "hybrid_vs_traditional": 52.30416666666667
+  }
+}

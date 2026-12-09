@@ -1,0 +1,17 @@
+{
+  "raw_wrms_ns": 91277.08671924315,
+  "scenario_A_poly_only_ns": 266.1757114919082,
+  "scenario_B_ai_prior_ns": 1436.8495829422554,
+  "scenario_C_ai_prior_poly_ns": 266.1757114919082,
+  "scenario_D_poly_ai_micro_ns": 266.2537915166282,
+  "ai_prefit_reduction_pct": 98.42583759562592,
+  "scenario_A_mm": 79797.47080805803,
+  "scenario_B_mm": 430756.6682465337,
+  "scenario_C_mm": 79797.47080805803,
+  "scenario_D_mm": 79820.87861058954,
+  "validation_C_lt_A": false,
+  "validation_D_le_A": false,
+  "n_baselines": 102,
+  "n_sessions": 24,
+  "n_observations": 317568
+}

@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+.vscode/
+data/raw/
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.nc
+*.nc
+*.h5
+*.hdf5
+*.docx
+*.pdf
+*.zip

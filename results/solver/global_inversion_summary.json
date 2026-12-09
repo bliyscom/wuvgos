@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-09-09T19:22:38.047999",
+  "solver": "VieVS (Vienna VLBI and Satellite Software / GNU Octave)",
+  "total_sessions_inverted": 24,
+  "valid_baselines_evaluated": 87,
+  "mean_postfit_wrms_ps": {
+    "traditional": 16.993548628952226,
+    "ai_prior": 16.993548628952226,
+    "hybrid": 15.531288211905618
+  },
+  "mean_baseline_repeatability_mm": {
+    "traditional": 3.335172413793104,
+    "ai_prior": 3.335172413793104,
+    "hybrid": 2.887241379310345
+  },
+  "median_baseline_repeatability_mm": {
+    "traditional": 2.45,
+    "ai_prior": 2.45,
+    "hybrid": 1.55
+  },
+  "overall_blr_improvement_pct": {
+    "ai_prior_vs_traditional": 0.0,
+    "hybrid_vs_traditional": -1.0551724137931016
+  },
+  "sub_millimeter_baselines": {
+    "traditional_count": 21,
+    "hybrid_count": 27,
+    "total_count": 87,
+    "hybrid_percentage": 31.03448275862069
+  }
+}
