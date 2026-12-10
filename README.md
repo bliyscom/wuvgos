@@ -7,7 +7,7 @@ Public reproducibility code and solver outputs accompanying the manuscript:
 
 - `src/` — Data processing, CatBoost/XGBoost/LightGBM/RF benchmarking, LOSO validation, SHAP/ERA5 diagnostics, and Paper 1 plotting scripts (`plot_paper1_figures.py`, `train_hybrid_v3_professional.py`, `process_all_2024_v3.py`, `solver_integration.py`, `reproducibility_audit.py`).
 - `results/solver/` — Published VieVS normal-equation baseline length repeatability (BLR) and 7-parameter Helmert outputs (`global_inversion_repeatability.csv`, `global_inversion_summary.json`, `helmert_datum_shifts.csv`, `station_repeatability.csv`).
-- `vievs/VLBI/WORK/` — GNU Octave 11.3.0 compatibility shims (`verLessThan.m`, `extractBefore.m`, `contains.m`, `string.m`, `split.m`, `fields.m`, `strings.m`, `untar.m`, `getReport.m`) and the $\alpha$-sensitivity sweep driver (`run_alpha_sweep_real.m`) for running VieVS `VIE_INIT` → `VIE_MOD` → `VIE_LSM` in Octave.
+- `vievs_octave_patches/` — GNU Octave 11.3.0 compatibility shims (`WORK/*.m`), the $\alpha$-sensitivity sweep driver (`WORK/run_alpha_sweep_real.m`), and the patched `VIE_LSM` modules (`vie_lsm.m` with Eq. (13) HHI covariance coupling, `helmert.m`, `splitx.m`, `snx_split.m`) for running VieVS `VIE_INIT` → `VIE_MOD` → `VIE_LSM` in Octave.
 
 ## Raw Data
 
