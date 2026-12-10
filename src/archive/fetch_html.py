@@ -1,8 +1,0 @@
-import requests
-
-token = "eyJ0eXAiOiJKV1QiLCJvcmlnaW4iOiJFYXJ0aGRhdGEgTG9naW4iLCJzaWciOiJlZGxqd3RwdWJrZXlfb3BzIiwiYWxnIjoiUlMyNTYifQ.eyJ0eXBlIjoiVXNlciIsInVpZCI6ImJhYmV5dG9ubnkiLCJleHAiOjE3ODMwNTk4MTMsImlhdCI6MTc3Nzg3NTgxMywiaXNzIjoiaHR0cHM6Ly91cnMuZWFydGhkYXRhLm5hc2EuZ292IiwiaWRlbnRpdHlfcHJvdmlkZXIiOiJlZGxfb3BzIiwiYWNyIjoiZWRsIiwiYXNzdXJhbmNlX2xldmVsIjozfQ.GfW5vTkIulNmN_Oz8R0ysPt8F5eGFkvRJSNlBC2GeD_qlCWH_LJ95loTDWDHSZvZFhIW7RXGP4uSs60_phm6q9vmaKORncMy4INVLkzfCxhAyTHmkxcJssGFsL2_jf38X3zcdb0euHctCU3vkORFNtgFQ66Ts-8XY94onPJo5KHejbJjLDo52m691hKKe7ruX0Wl8sxswhkmrTU688k82NMF_m_jp2pRDHNBfDFwzK4w6aFQBxGTzpKycVBf0s4MDwF2iio8iHILq2zc1ZjEEd6mEbpZ5mb8_-c6VAG5yw31hBo24ZI20gQ3m7znXwCCgOHX9kGDIhdKisLYmFAIAw"
-headers = {'Authorization': f'Bearer {token}'}
-r = requests.get("https://cddis.nasa.gov/archive/vlbi/ivsdata/vgosdb/2024/", headers=headers)
-with open("cddis_listing.html", "w", encoding="utf-8") as f:
-    f.write(r.text)
-print("Saved to cddis_listing.html")

@@ -12,3 +12,5 @@ data/processed/*.nc
 *.docx
 *.pdf
 *.zip
+src/archive/
+scratch/
