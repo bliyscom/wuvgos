@@ -23,5 +23,5 @@ Raw 2024 VGOS Operational (`vgosDB`) NetCDF4 archives are publicly available fro
 
 ## Authors & Acknowledgment
 
-Babey Dimla Tonny, Krisanadej Jaroensutasinee (`jkrisana@wu.ac.th`), Mullica Jaroensutasinee, and Elena B. Sparrow.  
+Babey Dimla Tonny, Krisanadej Jaroensutasinee (`krisanadej@gmail.com`), Mullica Jaroensutasinee, and Elena B. Sparrow.  
 Supported by the **College of Graduate Studies, Walailak University**, Thailand.
